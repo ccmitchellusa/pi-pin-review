@@ -1,0 +1,10 @@
+{
+  "name": "pi-pin-review",
+  "version": "0.1.0",
+  "description": "Static supply-chain review of an npm package and its full transitive tree before installing it into the Pi coding agent. Nothing is installed or run.",
+  "license": "MIT",
+  "private": true,
+  "bin": { "pi-pin-review": "pin-review.py" },
+  "keywords": ["pi", "npm", "supply-chain", "security", "review"],
+  "scripts": { "test": "python3 -I -m unittest discover -s test -p 'test_*.py'" }
+}
